@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Gayatri Nandini | Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        :root {
+            --bg: #ffffff;
+            --text: #333;
+            --card: #ffffff;
+            --primary: #667eea;
+            --secondary: #b780ee;
+        }
+
+      
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', sans-serif;
+            transition: 0.3s;
+        }
+
+        body {
+            background: var(--bg);
+            color: var(--text);
+        }
+          body.dark {
+            --bg: #121212;
+            --text: #f1f1f1;
+            --card: #1f1f1f;
+        }
+
+        header {
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            color: white;
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        header img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            border: 4px solid white;
+            object-fit: cover;
+           
+        }
+
+        nav {
+            background: var(--card);
+            padding: 15px;
+            text-align: center;
+            box-shadow: 0 2px 8px rgba(90, 6, 6, 0.1);
+            position: sticky;
+            top: 0;
+            z-index: 10;
+        }
+
+        nav a {
+            margin: 0 15px;
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: bold;
+        }
+
+        .toggle {
+            float: right;
+            margin-right: 20px;
+            cursor: pointer;
+        }
+
+        section {
+            padding: 60px 20px;
+            max-width: 1000px;
+            margin: auto;
+            animation: fadeIn 1s ease;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        h2 {
+            color: var(--secondary);
+            margin-bottom: 25px;
+            text-align: center;
+        }
+
+        .skills, .projects {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: var(--card);
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        button {
+            padding: 10px 25px;
+            background: var(--primary);
+            color: white;
+            border: none;
+            border-radius: 25px;
+            cursor: pointer;
+        }
+
+        footer {
+            background: var(--secondary);
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <img src="pic.jpg" alt="Gayatri Nandini">
+    <h1>Gayatri Nandini Chollangi</h1>
+    <p>B.Tech CSE | Web Developer |</p>
+</header>
+<nav>
+    <span class="toggle" onclick="toggleDark()">🌙</span>
+    <a href="#about">About</a>
+    <a href="#education">Education</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#certificates">Certificates</a>
+    <a href="#contact">Contact</a>
+    
+</nav>
+
+<section id="about">
+    <h2>About Me</h2>
+    <p style="text-align:center; line-height:1.8;">
+        I am a B.Tech 3rd year Computer Science and Systems Engineering student.
+        I enjoy building web applications.Versatile Computer Science student skilled in HTML, CSS, JavaScript, C, C++, Java, and Python. Experienced 
+in Web Development and Python internships, and currently learning Artificial Intelligence. Passionate 
+about coding, problem-solving, and building real-world tech solutions.
+    </p>
+</section>
+<section id="education">
+    <h2>Education</h2>
+
+    <div class="projects">
+        <div class="card">
+            <h3>B.Tech - Computer Science & Systems Engineering</h3>
+            <p><strong>Year:</strong> 2023 - Present</p>
+            <p><strong>College:</strong> Andhra University</p>
+            <p><strong>Status:</strong> 3rd Year</p>
+        </div>
+
+        <div class="card">
+            <h3>Intermediate (MPC)</h3>
+            <p><strong>Year:</strong> 2022 - 2023</p>
+            <p><strong>College:</strong> NRI Junior College</p>
+            <p><strong>Marks:</strong> 711/1000</p>
+            <p><strong>Board:</strong> BIEAP</p>
+            <p><strong>Location:</strong> Visakhapatnam</p>
+        </div>
+
+        <div class="card">
+            <h3>SSC (10th Standard)</h3>
+            <p><strong>Year:</strong>2018 - 2019</p>
+            <p><strong>School:</strong>Bhashyam public school</p>
+            <p><strong>Marks:</strong>9.8 </p>
+            <p><strong>Board:</strong> State Board</p>
+            <p><strong>Location:</strong> Amalapuram</p>
+            
+        </div>
+    </div>
+</section>
+
+<section id="skills">
+    <h2>Skills</h2>
+    <div class="skills">
+        <div class="card">HTML</div>
+        <div class="card">CSS</div>
+        <div class="card">JavaScript</div>
+        <div class="card">Python</div>
+        <div class="card">C Programming</div>
+        <div class="card">Java</div>
+        <div class="card">C++</div>
+        <div class="card">DBMS</div>
+        <div class="card">SQL</div>
+        <div class="card">MYSQL</div>
+        <div class="card">React.js</div>
+        <div class="card">Node.js</div>
+        <div class="card">Express</div>
+        <div class="card">MongoDb</div>
+        <div class="card">Angular</div>
+        <div class="card">MS-Office</div>
+    </div>
+</section>
+
+<section id="projects">
+    <h2>Projects</h2>
+    <div class="projects">
+        <div class="card">
+            <h3>Digital clock</h3>
+            <p>Shows the time Digitally</p>
+            <a href="/digital/digital.html" target="_blank">View Project</a>
+        </div>
+        <div class="card">
+            <h3>Calculator</h3>
+            <p>Quickly perform basic math calculations</p>
+            <a href="/cal/cal.html" target="_blank">View Project</a>
+        </div>
+        <div class="card">
+            <h3>Password Manager</h3>
+            <p>Frontend password storage</p>
+            <a href="/passwordmanager/passwordmanager.html" target="_blank">View Project</a>
+        </div>
+        <div class="card">
+            <h3>Sticky Notes</h3>
+            <p>Quickly write, save, and organize important reminders</p>
+            <a href="/sticky/sticky.html" target="_blank">View Project</a>
+        </div>
+        <div class="card">
+            <h3>ToDO List</h3>
+            <p>Organize tasks and track what needs to be completed</p>
+            <a href="/todo/todo.html" target="_blank">View Project</a>
+        </div>
+    <div class="card">
+            <h3>Calender-Todo List</h3>
+            <p>Plan tasks by date and stay organized</p>
+            <a href="/calendertodo/calendertodo.html" target="_blank">View Project</a>
+        </div>
+        <div class="card">
+            <h3>Student Marks</h3>
+            <p>Record, manage, and track student academic performance efficiently</p>
+            <a href="/studentmarks/studentmarks.html" target="_blank">View Project</a>
+        </div>
+        <div class="card">
+            <h3>Music Player</h3>
+            <p>User play, pause and listen their favorite songs easily</p>
+            <a href="/music/music.html" target="_blank">View Project</a>
+        </div>
+        <div class="card">
+            <h3>Reminder</h3>
+            <p>An application that helps users remember important tasks</p>
+            <a href="/reminder/reminder.html" target="_blank">View Project</a>
+        </div>
+        <div class="card">
+            <h3>Attendance Calculator</h3>
+            <p>Application that helps students calculate their attendance percentage</p>
+            <a href="/attendance/attedance.html" target="_blank">View Project</a>
+        </div>
+        <div class="card">
+            <h3>Restaurant</h3>
+            <p>Simple Restaurant page</p>
+            <a href="/restaurant/restaurant.html" target="_blank">View Project</a>
+        </div>
+    </div>
+</section>
+
+<section id="certificates">
+    <h2>Certificates</h2>
+
+    <div class="projects">
+         <div class="card">
+            <h3>Web Development (HTML, CSS, JavaScript) Internship</h3>
+            <p>Issued by: Millennium Software Solutions</p>
+            <p>Period: 24/05/2025-24/07/2025</p>
+            <a href="https://drive.google.com/file/d/1K8n9ZKmqV44dI6K4vlAPblzjsxB20ZXa/view?usp=drive_link" target="_blank">View Certificate</a>
+        </div>
+        <div class="card">
+            <h3>Python Programming Internship Certificate</h3>
+            <p>Issued by: OTP TECHNOLOGIES PVT LTD</p>
+            <p>Period: 25/08/2025-25/10/2025</p>
+            <a href="https://drive.google.com/file/d/1udmST90_hbMTilY-5uvnICOXbnz0hKPK/view?usp=drive_link" target="_blank">View Certificate</a>
+        </div>
+        <div class="card">
+            <h3>Artificial Intelligence</h3>
+            <p>Issued by: Data Pro</p>
+            <p>Period: 9/2025- present</p>
+        </div>
+         <div class="card">
+            <h3>Introduction to Cyber Security</h3>
+            <p>Issued by: Cisco Network Academy</p>
+            <a href="https://drive.google.com/file/d/1aguK9Y1BDB_oCgJIigf45F94RurIsyuM/view?usp=drive_link" target="_blank">View Certificate</a>
+        </div>
+         <div class="card">
+            <h3>Introduction to Data Science</h3>
+            <p>Issued by:Cisco Network Academy  </p>
+            <a href="https://drive.google.com/file/d/1ha85MHQVLfGONxz4-u4jf5KMMC0nGQ91/view?usp=drive_link" target="_blank">View Certificate</a>
+        </div>
+        <div class="card">
+            <h3>Core Java </h3>
+            <p>Issued by:Millennium Software Solutions</p>
+            <p>period:21/05/2025-5/07/2025</p>
+           <a href="https://drive.google.com/file/d/1l29_Xn1pqvYTZ-kWg-qPpNJUuO_Frpgq/view?usp=drive_link" target="_blank">View Certificate</a>
+        </div>
+        <div class="card">
+            <h3>Deloitte – Cyber Job Simulation </h3>
+            <p>Issued by:FORAGE</p>
+            <p>Period:February</p>
+            <a href="https://drive.google.com/file/d/1rxmewKUj8w-kt9Re5swYzxMD5GmyHKBc/view?usp=drive_link" target="_blank">View Certificate</a>
+        </div>
+        <div class="card">
+            <h3>Deloitte – Data Analytics Job Simulation</h3>
+            <p>Issued by:FORAGE</p>
+            <p>Period:February</p>
+            <a href="https://drive.google.com/file/d/1VDyybeioykHHcGWdfqT-gSkIzPQCFBcf/view?usp=drive_link" target="_blank">View Certificate</a>
+        </div>
+          <div class="card">
+            <h3>JPMorgan Chase & Co. – Quantitative Research Job Simulation</h3>
+            <p>Issued by:FORAGE</p>
+            <p>Period:February</p>
+            <a href="https://drive.google.com/file/d/1RhtZWeOAIq3MBV4idnJLLPAQbsDY2u_W/view?usp=drive_link" target="_blank">View Certificate</a>
+
+        </div>
+          <div class="card">
+            <h3>JPMorgan Chase & Co. – Software Engineering Job Simulation</h3>
+            <p>Issued by:FORAGE</p>
+            <p>Period:February</p>
+            <a href="https://drive.google.com/file/d/1Z-wiI-h-Er7568ysHJn91iYLHdalK2UX/view?usp=drive_link" target="_blank">View Certificate</a>
+        </div>
+          <div class="card">
+            <h3>Tata Group – Cyber Security Analyst Simulation</h3>
+            <p>Issued by:FORAGE</p>
+            <p>Period:February</p>
+            <a href="https://drive.google.com/file/d/1o9NjhTLD0eJiogCjTUQseAO4Nksq4Iwg/view?usp=drive_link" target="_blank">View Certificate</a>
+        </div>
+          <div class="card">
+            <h3>Tata Group – Data Visualisation: Empowering Business with Effective Insight </h3>
+            <p>Issued by:FORAGE</p>
+            <p>Period:February</p>
+            <a href="https://drive.google.com/file/d/1y0bwspi7EUYdr5SrtDAgeVGW9abTpy3T/view?usp=drive_link" target="_blank">View Certificate</a>
+        </div>
+          <div class="card">
+            <h3>Tata Group – ESG Job Simulation </h3>
+            <p>Issued by:FORAGE</p>
+            <p>Period:February</p>
+            <a href="https://drive.google.com/file/d/1kVqR52n2JrIyBz8tltYvAEo1iIlnvrKi/view?usp=drive_link" target="_blank">View Certificate</a>
+        </div> 
+        <div class="card">
+            <h3>Tata Group – GenAI Powered Data Analytics Job Simulation </h3>
+            <p>Issued by:FORAGE</p>
+            <p>Period:February</p>
+            <a href="https://drive.google.com/file/d/1VW-K_rfX6cDYaYyxApFOJhMEyxfJvR8j/view?usp=drive_link" target="_blank">View Certificate</a>
+        </div>
+        <div class="card">
+            <h3>NASSCOM– Skill Quotient (Quiz) | #UpskillwithNasscom</h3>
+            <p>Issued by:NASSCOM</p>
+            <p>Period:February</p>
+            <a href="https://drive.google.com/file/d/1_dW3NxHY4TQ-RxO4fPhGsOdfIGFuNhZS/view?usp=drive_link" target="_blank">View Certificate</a>
+        </div>
+          <div class="card">
+            <h3>Microsoft Security, Compliance, and Identity Fundamentals (4-Hour Accelerated version)</h3>
+            <p>Issued by: Koenig</p>
+            <a href="https://drive.google.com/file/d/1A9s7HKa4i78trmhzSFsHDclDYXTZAHdP/view?usp=drive_link" target="_blank">View Certificate</a>
+            </div>
+            <div class="card">
+            <h3>Technology in 2035</h3>
+            <p>Expert talk held by csse department</p>
+            <a href="https://drive.google.com/file/d/1PWKCOJsk92P9GkIVAysi9x-BULMZ57E6/view?usp=drive_link" target="_blank">View Certificate</a>
+            </div>
+       </div>
+</section>
+<section id="contact">
+    <h2>Contact</h2>
+    <p style="text-align:center;">📧 gayatrinandini14@gmail.com</p>
+    <p style="text-align:center;">📍 Visakhapatnam, India</p>
+    <p style="text-align:center;">📞 9618948819</p>
+    <p style="text-align:center;">
+    🔗 <a href="https://www.linkedin.com/in/gayatrinandini14" target="_blank">LinkedIn</a></p>
+    <p style="text-align:center;">💻 <a href="https://github.com/gayatrinandini144" target="_blank">GitHub</a></p>
+    <div style="text-align:center; margin-top:20px;">
+        <a href="rwp.pdf" download>
+            <button>Download Resume</button>
+        </a>
+    </div>
+
+</section>
+<script>
+    function toggleDark() {
+        document.body.classList.toggle("dark");
+    }
+</script>
+
+<footer>
+    © 2025 Gayatri Nandini Chollangi
+</footer>
+
+</body>
+</html>
